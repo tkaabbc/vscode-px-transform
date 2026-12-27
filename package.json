@@ -69,6 +69,11 @@
           "default": "px",
           "description": "The unit before the transformation. 转换前的单位"
         },
+        "transform.showSuccessMessage": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show a notification after a successful conversion. 转换成功后显示通知。"
+        },
         "transform.unitPrecision": {
           "type": "integer",
           "default": 3,

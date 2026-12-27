@@ -13,5 +13,6 @@ export const getTransformConfiguration = () => {
     targetUnit: config.get<string>('targetUnit'),
     sourceUnit: config.get<string>('sourceUnit'),
     unitPrecision: config.get<number>('unitPrecision'),
+    showSuccessMessage: config.get<boolean>('showSuccessMessage', true),
   };
 };
