@@ -29,6 +29,10 @@ Using this extension is easy:
 
 4. Press "Alt + Z" (Mac press "option + Z").
 
+To hide success notifications for both conversion directions, set
+`"transform.showSuccessMessage": false` in your VS Code settings.
+Warnings and errors still appear.
+
 ##
 
 ---
@@ -46,6 +50,8 @@ Using this extension is easy:
 
 - 作用二：对数值做乘法，如要把所有的 px 都乘 2：
   - 2px -> 4px
+
+在 VS Code 设置中添加 `"transform.showSuccessMessage": false`，即可关闭正向和逆向转换的成功通知。警告和错误提示仍会显示。
 
 ---
 

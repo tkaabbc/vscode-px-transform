@@ -57,7 +57,6 @@ export function runConversion(
         const originalText = textEditor.document
           .lineAt(i)
           .text.slice(col.start, col.end);
-        showErrorMessage(`${col.start}`);
         const { convertedText, matcheCounts } = getConvertedResult(
           originalText,
           convertConfig
@@ -73,7 +72,7 @@ export function runConversion(
 
     if (totalConversion === 0) {
       showWarningMessage(MESSAGES.NO_VALUE_TRANSFORMED);
-    } else {
+    } else if (config.showSuccessMessage) {
       showInformationMessage(MESSAGES.TRANSFORM_SUCCESS);
     }
   });
